@@ -1,1 +1,1 @@
-Especificação de Caso de Uso：https://docs.google.com/spreadsheets/d/1QabnkerIT5SY2VHQYUesqGILz6Hq6BJqjMZUI4wjGQA/edit?usp=sharing
+Especificação de Caso de Uso：https://docs.google.com/spreadsheets/d/1ym1IVIBYfI2W_CXy_MleNZsM-CVoLBlOtlGAKQ431JU/edit?usp=sharing
