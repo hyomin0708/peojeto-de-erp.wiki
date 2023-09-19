@@ -1,1 +1,1 @@
-Diagrama de Classe de Domínio：https://drive.google.com/file/d/1tdGdV0cd6HiPv7yIwc-RTDzYkg4nwn1s/view?usp=drive_link
+Diagrama de Classe de Domínio：https://drive.google.com/file/d/1tdGdV0cd6HiPv7yIwc-RTDzYkg4nwn1s/view?usp=drive_link ou https://drive.google.com/file/d/1qXufw_DUv9xIXS20hO5e2ZVvfDEoVS5P/view?usp=sharing
